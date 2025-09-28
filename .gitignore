@@ -1,0 +1,14 @@
+# === Frontend ===
+frontend/node_modules/
+frontend/dist/
+
+# === Backend ===
+backend/node_modules/
+
+# === Common ===
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+/build
